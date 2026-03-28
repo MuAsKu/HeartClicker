@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1a0a12" />
+  <meta name="description" content="Нажми — посмотри, что будет." />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Нажми сюда" />
+  <meta property="og:description" content="Интерактив — открой в чате." />
+  <meta property="og:url" content="" />
+  <meta property="og:image" content="" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <title>Нажми</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='24' font-size='22'%3E💗%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"></div>
+
+  <div class="floaties" aria-hidden="true">
+    <span class="floaties__orb floaties__orb--a"></span>
+    <span class="floaties__orb floaties__orb--b"></span>
+    <span class="floaties__orb floaties__orb--c"></span>
+    <span class="floaties__orb floaties__orb--d"></span>
+  </div>
+
+  <div class="ambience" aria-hidden="true">
+    <div class="ambience__vignette"></div>
+    <div class="ambience__glow ambience__glow--tl"></div>
+    <div class="ambience__glow ambience__glow--tr"></div>
+    <div class="ambience__glow ambience__glow--bl"></div>
+    <div class="ambience__glow ambience__glow--br"></div>
+    <span class="ambience__corner ambience__corner--tl">✦</span>
+    <span class="ambience__corner ambience__corner--tr">✦</span>
+    <span class="ambience__corner ambience__corner--bl">✦</span>
+    <span class="ambience__corner ambience__corner--br">✦</span>
+    <span class="ambience__star ambience__star--1"></span>
+    <span class="ambience__star ambience__star--2"></span>
+    <span class="ambience__star ambience__star--3"></span>
+    <span class="ambience__star ambience__star--4"></span>
+    <span class="ambience__star ambience__star--5"></span>
+    <span class="ambience__star ambience__star--6"></span>
+    <span class="ambience__star ambience__star--7"></span>
+    <span class="ambience__star ambience__star--8"></span>
+    <span class="ambience__dot ambience__dot--1"></span>
+    <span class="ambience__dot ambience__dot--2"></span>
+    <span class="ambience__dot ambience__dot--3"></span>
+    <span class="ambience__dot ambience__dot--4"></span>
+    <span class="ambience__dot ambience__dot--5"></span>
+    <span class="ambience__dot ambience__dot--6"></span>
+    <svg class="ambience__miniheart ambience__miniheart--1" viewBox="0 0 24 24" aria-hidden="true">
+      <path fill="none" stroke="currentColor" stroke-width="1.2" d="M12 20.35l-1.1-1C6.35 15.35 3 12.55 3 9.25 3 6.85 4.85 5 7.25 5c1.35 0 2.65.65 3.45 1.65.8-1 2.1-1.65 3.45-1.65C16.15 5 18 6.85 18 9.25c0 3.3-3.35 6.1-7.9 10.1L12 20.35z" />
+    </svg>
+    <svg class="ambience__miniheart ambience__miniheart--2" viewBox="0 0 24 24" aria-hidden="true">
+      <path fill="none" stroke="currentColor" stroke-width="1.2" d="M12 20.35l-1.1-1C6.35 15.35 3 12.55 3 9.25 3 6.85 4.85 5 7.25 5c1.35 0 2.65.65 3.45 1.65.8-1 2.1-1.65 3.45-1.65C16.15 5 18 6.85 18 9.25c0 3.3-3.35 6.1-7.9 10.1L12 20.35z" />
+    </svg>
+    <svg class="ambience__miniheart ambience__miniheart--3" viewBox="0 0 24 24" aria-hidden="true">
+      <path fill="none" stroke="currentColor" stroke-width="1.2" d="M12 20.35l-1.1-1C6.35 15.35 3 12.55 3 9.25 3 6.85 4.85 5 7.25 5c1.35 0 2.65.65 3.45 1.65.8-1 2.1-1.65 3.45-1.65C16.15 5 18 6.85 18 9.25c0 3.3-3.35 6.1-7.9 10.1L12 20.35z" />
+    </svg>
+    <svg class="ambience__miniheart ambience__miniheart--4" viewBox="0 0 24 24" aria-hidden="true">
+      <path fill="none" stroke="currentColor" stroke-width="1.2" d="M12 20.35l-1.1-1C6.35 15.35 3 12.55 3 9.25 3 6.85 4.85 5 7.25 5c1.35 0 2.65.65 3.45 1.65.8-1 2.1-1.65 3.45-1.65C16.15 5 18 6.85 18 9.25c0 3.3-3.35 6.1-7.9 10.1L12 20.35z" />
+    </svg>
+    <svg class="ambience__miniheart ambience__miniheart--5" viewBox="0 0 24 24" aria-hidden="true">
+      <path fill="none" stroke="currentColor" stroke-width="1.2" d="M12 20.35l-1.1-1C6.35 15.35 3 12.55 3 9.25 3 6.85 4.85 5 7.25 5c1.35 0 2.65.65 3.45 1.65.8-1 2.1-1.65 3.45-1.65C16.15 5 18 6.85 18 9.25c0 3.3-3.35 6.1-7.9 10.1L12 20.35z" />
+    </svg>
+  </div>
+
+  <div class="rings" id="rings" aria-hidden="true">
+    <svg
+      class="rings__svg"
+      viewBox="0 0 100 100"
+      preserveAspectRatio="xMidYMid meet"
+      aria-hidden="true"
+    >
+      <defs>
+        <path
+          id="heartPulseOutline"
+          d="M 50.03 23.93 L 50.06 23.48 L 50.23 22.16 L 50.70 20.07 L 51.59 17.37 L 52.98 14.26 L 54.96 10.98 L 57.53 7.76 L 60.69 4.86 L 64.37 2.49 L 68.50 0.84 L 72.94 0.04 L 77.54 0.19 L 82.12 1.30 L 86.52 3.35 L 90.54 6.28 L 94.02 9.95 L 96.81 14.25 L 98.79 19.00 L 99.87 24.07 L 100.00 29.31 L 99.18 34.60 L 97.43 39.84 L 94.85 44.97 L 91.54 49.95 L 87.65 54.77 L 83.33 59.43 L 78.78 63.93 L 74.17 68.31 L 69.67 72.57 L 65.45 76.70 L 61.63 80.68 L 58.33 84.48 L 55.59 88.03 L 53.46 91.27 L 51.91 94.11 L 50.90 96.48 L 50.32 98.29 L 50.08 99.47 L 50.03 100.00 L 50.02 99.84 L 49.90 99.01 L 49.52 97.53 L 48.76 95.45 L 47.51 92.86 L 45.69 89.83 L 43.28 86.43 L 40.28 82.76 L 36.73 78.87 L 32.71 74.81 L 28.34 70.62 L 23.77 66.31 L 19.16 61.88 L 14.70 57.30 L 10.56 52.58 L 6.91 47.68 L 3.92 42.63 L 1.72 37.44 L 0.39 32.17 L 0.00 26.89 L 0.57 21.71 L 2.07 16.77 L 4.44 12.20 L 7.56 8.18 L 11.31 4.83 L 15.53 2.30 L 20.04 0.67 L 24.65 0.00 L 29.19 0.29 L 33.51 1.50 L 37.44 3.50 L 40.90 6.14 L 43.79 9.22 L 46.08 12.50 L 47.79 15.73 L 48.94 18.68 L 49.62 21.12 L 49.94 22.87 L 50.03 23.80 Z"
+        />
+      </defs>
+      <g class="rings__pulse rings__pulse--1">
+        <use href="#heartPulseOutline" class="rings__use" />
+      </g>
+      <g class="rings__pulse rings__pulse--2">
+        <use href="#heartPulseOutline" class="rings__use" />
+      </g>
+      <g class="rings__pulse rings__pulse--3">
+        <use href="#heartPulseOutline" class="rings__use" />
+      </g>
+    </svg>
+  </div>
+
+  <div class="flash-overlay" id="flashOverlay" aria-hidden="true"></div>
+  <div class="ripple-root" id="rippleRoot" aria-hidden="true"></div>
+
+  <canvas id="stage" aria-label="Анимация"></canvas>
+
+  <a
+    class="insta-byline"
+    href="https://www.instagram.com/nota_01_/"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Instagram: @nota_01_"
+  >@nota_01_</a>
+
+  <aside class="gamebar" id="gamebar" aria-label="Прогресс">
+    <div class="gamebar__row">
+      <span class="gamebar__level" id="gameLevel">Первый контакт</span>
+      <span class="gamebar__streak" id="gameStreak" hidden>Серия ×<span id="gameStreakN">0</span> 🔥</span>
+    </div>
+    <div class="gamebar__meter" role="presentation">
+      <span class="gamebar__meter-label">Опыт</span>
+      <div class="gamebar__track">
+        <div class="gamebar__fill gamebar__fill--xp" id="gameXpFill"></div>
+      </div>
+      <span class="gamebar__meter-val" id="gameXpText">0 / 100</span>
+    </div>
+    <div class="gamebar__meter gamebar__meter--charge" role="presentation">
+      <span class="gamebar__meter-label">Заряд 💗</span>
+      <div class="gamebar__track gamebar__track--charge">
+        <div class="gamebar__fill gamebar__fill--charge" id="gameChargeFill"></div>
+      </div>
+      <span class="gamebar__meter-val" id="gameChargeText">0%</span>
+    </div>
+  </aside>
+
+  <div class="gameToast" id="gameToast" aria-live="polite"></div>
+
+  <div class="hud" id="hud">
+    <p class="hud__pulse" aria-hidden="true"></p>
+    <p class="hud__hint" id="hintText">Нажми</p>
+  </div>
+
+  <div class="reveal" id="reveal" hidden>
+    <p class="reveal__text" id="messageText" hidden></p>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <script src="sounds.js"></script>
+  <script src="heart.js"></script>
+</body>
+</html>
